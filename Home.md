@@ -10,13 +10,14 @@ In this project, I take a SYN6288 Speech Synthesis Module and implement it to sp
 * SYN6288 Speech Synthesis Module
 
 ## Wiring Guide
-+---------+---------+
+
 | Arduino | SYN6288 |
-+---------+---------+
+|---------|---------|
 | 5V      | VDD     |
 | RX      | TX      |
 | TX      | RX      |
 | GND     | GND     |
-+---------+---------+
+
+
 
 
