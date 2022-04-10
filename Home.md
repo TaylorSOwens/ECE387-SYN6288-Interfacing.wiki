@@ -20,6 +20,7 @@ In this project, I take a SYN6288 Speech Synthesis Module and implement it to sp
 
 ## Demo
 Linked below is a video of my demo of the project functioning as intended:
+
 [Youtube Video](https://youtu.be/XtoSSYjBWrc)
 
 
